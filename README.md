@@ -15,9 +15,10 @@ Python 기반 보안 자동화 프로젝트 모음입니다.
 
 ## Projects
 
-| No. | Project | Description | Status |
-|---|---|---|---|
-| 01 | [Auth Log Analyzer](./auth-log-analyzer) | 인증 로그 이상 행위 탐지 및 분석 자동화 | Completed |
+| Project | Description | Status |
+|---|---|---|
+| [Authentication Log Analyzer](./auth-log-analyzer) | 인증 로그 기반 이상 접근 탐지 | Completed |
+| [IP Threat Intelligence](./ip-threat-intelligence) | REST API 기반 IP 위협 정보 수집 및 분석 | Completed |
 
 ## 개발 방향
 
