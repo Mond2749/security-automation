@@ -1,0 +1,37 @@
+services:
+  syslog-collector:
+    build:
+      context: .
+      dockerfile: Dockerfile
+
+    image: security-syslog-collector:1.0
+    container_name: security-syslog-collector
+
+    ports:
+      - "127.0.0.1:5514:5514/tcp"
+      - "127.0.0.1:5514:5514/udp"
+
+    environment:
+      SYSLOG_HOST: "0.0.0.0"
+      SYSLOG_PORT: "5514"
+      SYSLOG_OUTPUT_DIR: "/app/data"
+
+    volumes:
+      - syslog-data:/app/data
+
+    restart: unless-stopped
+
+    read_only: true
+
+    cap_drop:
+      - ALL
+
+    security_opt:
+      - no-new-privileges:true
+
+    mem_limit: 256m
+    cpus: 0.5
+    pids_limit: 128
+
+volumes:
+  syslog-data:

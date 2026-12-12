@@ -1,0 +1,13 @@
+.git
+.gitignore
+.vscode
+.venv
+.env
+__pycache__
+*.pyc
+*.log
+*.jsonl
+data/
+output/
+tests/
+README.md

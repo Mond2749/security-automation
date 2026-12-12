@@ -234,3 +234,6 @@ __pycache__/
 
 # Local configuration
 .env
+
+# Allow synthetic sample logs
+!log-parser-normalizer/data/*.log

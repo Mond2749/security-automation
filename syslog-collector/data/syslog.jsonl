@@ -1,0 +1,6 @@
+{"received_at": "2026-12-12T11:34:47+00:00", "source_ip": "127.0.0.1", "source_port": 57172, "protocol": "UDP", "message": "date=2026-12-12 time=10:00:00 srcip=192.0.2.10 dstip=198.51.100.20 dstport=443 action=accept"}
+{"received_at": "2026-12-12T11:34:47+00:00", "source_ip": "127.0.0.1", "source_port": 64667, "protocol": "TCP", "message": "date=2026-12-12 time=10:00:00 srcip=192.0.2.10 dstip=198.51.100.20 dstport=443 action=accept"}
+{"received_at": "2026-12-12T11:34:47+00:00", "source_ip": "127.0.0.1", "source_port": 64668, "protocol": "TCP", "message": "2026-12-12 10:05:00 user=user01 src=192.0.2.20 action=Logon_Deny"}
+{"received_at": "2026-12-12T11:34:47+00:00", "source_ip": "127.0.0.1", "source_port": 57173, "protocol": "UDP", "message": "2026-12-12 10:05:00 user=user01 src=192.0.2.20 action=Logon_Deny"}
+{"received_at": "2026-12-12T11:34:47+00:00", "source_ip": "127.0.0.1", "source_port": 57174, "protocol": "UDP", "message": "Dec 12 10:10:00 server01 sshd[1234]: Failed password for user01 from 192.0.2.30 port 52341 ssh2"}
+{"received_at": "2026-12-12T11:34:47+00:00", "source_ip": "127.0.0.1", "source_port": 64669, "protocol": "TCP", "message": "Dec 12 10:10:00 server01 sshd[1234]: Failed password for user01 from 192.0.2.30 port 52341 ssh2"}
