@@ -1,0 +1,26 @@
+=== Synthetic Test Data ===
+
+Customer A
+RRN: 900101-1000000
+Phone: 010-0000-0000
+Email: user01@example.com
+Card: 4111-1111-1111-1111
+
+Customer B
+RRN: 000229-3000000
+Phone: 010-0000-0001
+Email: user02@example.org
+Card: 5555-5555-5555-4444
+
+=== False Positive Test ===
+
+Invalid RRN: 991332-1000000
+Invalid Phone: 010-123-123
+Invalid Email: user@example
+Invalid Card: 1234-5678-9012-3456
+
+=== Normal Data ===
+
+Server: WEB-SERVER-01
+IP Address: 192.0.2.10
+Status: Normal
