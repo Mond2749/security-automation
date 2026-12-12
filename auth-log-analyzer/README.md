@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Auth Log Analyzer
 
 Python 기반 인증 로그 이상 행위 탐지 및 분석 자동화 도구
