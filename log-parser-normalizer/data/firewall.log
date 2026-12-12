@@ -1,0 +1,5 @@
+date=2026-12-12 time=10:00:00 srcip=192.0.2.10 dstip=198.51.100.20 dstport=443 action=accept
+date=2026-12-12 time=10:01:00 srcip=192.0.2.11 dstip=198.51.100.20 dstport=22 action=deny
+date=2026-12-12 time=10:02:00 srcip=192.0.2.12 dstip=198.51.100.21 dstport=80 action=accept
+date=2026-12-12 time=10:03:00 srcip=192.0.2.13 dstip=198.51.100.22 dstport=3389 action=drop
+date=2026-12-12 time=10:04:00 srcip=999.999.999.999 dstip=198.51.100.20 dstport=443 action=accept

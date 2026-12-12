@@ -1,0 +1,5 @@
+2026-12-12 10:05:00 user=user01 src=192.0.2.20 action=Logon_Deny
+2026-12-12 10:06:00 user=user01 src=192.0.2.20 action=Network_Access
+2026-12-12 10:07:00 user=user02 src=192.0.2.21 action=Logon_Deny
+2026-12-12 10:08:00 user=user03 src=192.0.2.22 action=Redirect_Deny
+2026-12-12 10:09:00 user=user04 src=192.0.2.23 action=Unknown_Action
