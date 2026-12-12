@@ -1,44 +1,106 @@
-# Security Automation
+# Security Automation Portfolio
 
-정보보안 운영 및 분석 업무의 효율화를 위한
-Python 기반 보안 자동화 프로젝트 모음입니다.
+Python 기반 정보보안 운영 및 보안 자동화 프로젝트
 
-## 주요 기술 분야
+## Overview
 
-- SIEM & Security Monitoring
-- Detection Engineering
-- Security Automation
-- Log Analysis
-- Incident Response
-- Threat Intelligence
-- Cloud Security
+SIEM, DLP, Threat Intelligence 등 정보보안 운영 경험을 기반으로 보안 데이터 분석, 위협 탐지, 개인정보 보호 및 반복적인 보안 운영 업무의 자동화를 구현하는 개인 프로젝트입니다.
+
+개별 보안 기능의 구현을 시작으로 로그 수집, 데이터 분석, API 연동, 시각화 및 통합 보안 자동화 플랫폼 구축을 목표로 합니다.
+
+## Core Competencies
+
+- Security Information and Event Management (SIEM)
+- Security Log Analysis & Threat Detection
+- Data Loss Prevention (DLP)
+- Threat Intelligence & REST API Integration
+- Python-based Security Automation
+- Security Monitoring & Reporting
 
 ## Projects
 
 | Project | Description | Status |
 |---|---|---|
-| [Authentication Log Analyzer](./auth-log-analyzer) | 인증 로그 기반 이상 접근 탐지 | Completed |
-| [IP Threat Intelligence](./ip-threat-intelligence) | 외부 위협 인텔리전스 API 연동 및 IP 위험도 분석 | Completed |
-| [Sensitive Data Scanner](./sensitive-data-scanner) | 개인정보 탐지 및 마스킹 자동화 | Completed |
+| [01. Authentication Log Analyzer](./auth-log-analyzer) | 인증 로그 기반 이상 접근 및 반복 로그인 실패 탐지 | Completed |
+| [02. IP Threat Intelligence](./ip-threat-intelligence) | 외부 위협 인텔리전스 API 연동 및 IP 위험도 분석 | Completed |
+| [03. Sensitive Data Scanner](./sensitive-data-scanner) | 개인정보 패턴 탐지, 유효성 검증 및 마스킹 | Completed |
+| [04. Security Report Generator](./security-report-generator) | SIEM, Threat Intelligence, DLP 통합 보안 보고서 생성 | Completed |
 
-## 개발 방향
+## Integrated Security Architecture
 
-- 실무 보안 운영 시나리오 기반 프로젝트 구현
-- 반복적인 보안 업무 자동화
-- 이상 행위 탐지 정책 설계 및 검증
-- 재사용 가능한 코드 구조 설계
-- 단위 테스트 기반 품질 관리
+```text
+Authentication Logs ──► SIEM Detection ─────────┐
+                                                │
+IP Addresses ─────────► Threat Intelligence ────┤
+                                                │
+Documents ────────────► DLP Scanner ────────────┤
+                                                │
+                                                ▼
+                                  Security Report Generator
+                                                │
+                                                ▼
+                                    Integrated HTML Report
+```
 
-## Environment
+## Sample Security Report
 
-- Python
-- VS Code
-- Git / GitHub
+![Security Monitoring Report](./security-report-generator/docs/sample_report.png)
 
-## Disclaimer
+## Technical Stack
 
-모든 프로젝트는 개인 학습 및 기술 검증을 목적으로
-개발되었으며 실제 기업의 내부 정보나 데이터를 포함하지 않습니다.
+| Category | Technology |
+|---|---|
+| Language | Python |
+| Data Processing | CSV, JSON, Regular Expression |
+| API Integration | REST API, Requests |
+| Threat Intelligence | AbuseIPDB |
+| Security | Pattern Detection, Data Masking, Input Validation |
+| Reporting | HTML, CSS |
+| Testing | unittest, Mock |
+| Development | Git, GitHub, VS Code |
+
+## Project Metrics
+
+| Metric | Result |
+|---|---:|
+| Completed Projects | 4 |
+| Unit Test Cases | 58 |
+| Integrated Security Data Sources | 3 |
+
+## Development Roadmap
+
+- [x] Authentication Log Analyzer
+- [x] IP Threat Intelligence
+- [x] Sensitive Data Scanner
+- [x] Security Report Generator
+- [ ] Log Parser & Normalizer
+- [ ] Docker-based Syslog Collector
+- [ ] Security REST API
+- [ ] Security Monitoring Dashboard
+- [ ] AWS CloudTrail Analyzer
+- [ ] AWS IAM Security Auditor
+- [ ] MITRE ATT&CK Mapping
+- [ ] Mini SOAR Platform
+
+## Security Principles
+
+- 실제 기업 내부 데이터 및 고객 개인정보 미사용
+- 가상 테스트 데이터 기반 기능 검증
+- API Key 및 인증정보 환경변수 관리
+- 개인정보 마스킹 및 민감정보 노출 방지
+- 예외 처리 및 입력 데이터 검증
+- 단위 테스트 기반 기능 검증
+- 생성된 분석 결과 및 인증정보 Git 추적 제외
+
+## Author
+
+**SooYoung Jung (Mond2749)**
+
+Information Security Operations & Security Automation
+
+Professional Experience: SIEM · DLP · Security Monitoring
+
+GitHub: https://github.com/Mond2749
 
 ## License
 

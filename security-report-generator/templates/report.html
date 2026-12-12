@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Security Monitoring Report</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 32px;
+            background: #f1f5f9;
+            color: #1e293b;
+            font-family: "Malgun Gothic", Arial, sans-serif;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        header {
+            background: #14263e;
+            color: white;
+            padding: 32px;
+            border-radius: 12px;
+            margin-bottom: 24px;
+        }
+
+        header h1 {
+            margin: 12px 0;
+            font-size: 30px;
+        }
+
+        header p {
+            color: #b8c9dc;
+            margin-bottom: 0;
+        }
+
+        .subtitle {
+            color: #b8c9dc;
+            font-size: 13px;
+            letter-spacing: 2px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            margin-bottom: 24px;
+        }
+
+        .detail-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 24px;
+            border-radius: 12px;
+            border: 1px solid #e2e8f0;
+            margin-bottom: 20px;
+        }
+
+        .metric {
+            font-size: 40px;
+            font-weight: bold;
+            margin: 12px 0;
+        }
+
+        .siem {
+            color: #b45309;
+        }
+
+        .threat {
+            color: #2563eb;
+        }
+
+        .dlp {
+            color: #b91c1c;
+        }
+
+        .muted {
+            color: #64748b;
+            font-size: 13px;
+        }
+
+        h2 {
+            font-size: 18px;
+            margin-top: 0;
+            margin-bottom: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            padding: 12px;
+            border-bottom: 1px solid #e2e8f0;
+            text-align: left;
+            overflow-wrap: anywhere;
+        }
+
+        th {
+            background: #f8fafc;
+            font-size: 13px;
+            color: #64748b;
+        }
+
+        .number {
+            text-align: right;
+            font-weight: bold;
+        }
+
+        .bar-track {
+            background: #e2e8f0;
+            height: 10px;
+            border-radius: 5px;
+            overflow: hidden;
+        }
+
+        .bar {
+            height: 100%;
+            background: #5279ad;
+            border-radius: 5px;
+        }
+
+        .status-ok {
+            color: #15803d;
+            font-weight: bold;
+        }
+
+        .status-error {
+            color: #b91c1c;
+            font-weight: bold;
+        }
+
+        .warning {
+            background: #fff7ed;
+            border: 1px solid #fdba74;
+            color: #9a3412;
+            padding: 16px;
+            border-radius: 8px;
+            margin-bottom: 24px;
+        }
+
+        footer {
+            text-align: center;
+            color: #64748b;
+            font-size: 12px;
+            padding: 24px;
+        }
+
+        @media (max-width: 768px) {
+            body {
+                padding: 16px;
+            }
+
+            .grid, .detail-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+<div class="container">
+
+    <header>
+        <div class="subtitle">SECURITY OPERATIONS</div>
+        <h1>Security Monitoring Report</h1>
+        <p>통합 보안 분석 보고서</p>
+        <p>Generated at: $generated_at</p>
+    </header>
+
+    $warning
+
+    <div class="grid">
+
+        <div class="card">
+            <div>SIEM Alerts</div>
+            <div class="metric siem">$siem_total</div>
+            <div class="muted">이상 접근 탐지 건수</div>
+        </div>
+
+        <div class="card">
+            <div>Threat Intelligence</div>
+            <div class="metric threat">$threat_total</div>
+            <div class="muted">IP 위험도 분석 건수</div>
+        </div>
+
+        <div class="card">
+            <div>DLP Findings</div>
+            <div class="metric dlp">$dlp_total</div>
+            <div class="muted">개인정보 탐지 건수</div>
+        </div>
+
+    </div>
+
+    <div class="detail-grid">
+
+        <section class="card">
+            <h2>SIEM Severity Distribution</h2>
+            $siem_severity_table
+        </section>
+
+        <section class="card">
+            <h2>Threat Intelligence Severity</h2>
+            $threat_severity_table
+        </section>
+
+        <section class="card">
+            <h2>SIEM Detection Types</h2>
+            $detection_table
+        </section>
+
+        <section class="card">
+            <h2>DLP Detection Types</h2>
+            $dlp_table
+        </section>
+
+    </div>
+
+    <section class="card">
+        <h2>Data Source Status</h2>
+        $source_status_table
+    </section>
+
+    <footer>
+        Security Automation Portfolio |
+        Generated by Python |
+        Mond2749
+    </footer>
+
+</div>
+</body>
+</html>
